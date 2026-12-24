@@ -6,6 +6,8 @@
 
 **直接玩（手機、電腦都可以，不用下載）：https://emilyduet.github.io/rapier-rooftop-golf/**
 
+影片：https://youtu.be/JomCuQDWTlk
+
 ![水塔溜滑梯](media/slide.jpg)
 
 ## 怎麼玩
